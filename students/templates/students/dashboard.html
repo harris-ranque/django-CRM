@@ -1,0 +1,16 @@
+<h1>Students</h1>
+
+{% if organisation %}
+    <p>Organization: {{ organisation.name }}</p>
+{% else %}
+    <p>You are not linked to an organization yet. Ask an administrator to assign you a membership.</p>
+{% endif %}
+
+<ul>
+    {% for student in students %}
+        <li>
+            {{ student.first_name }}
+            {{ student.last_name }}
+        </li>
+    {% endfor %}
+</ul>
